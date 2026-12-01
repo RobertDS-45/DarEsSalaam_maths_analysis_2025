@@ -1,0 +1,10 @@
+# Ignore raw HTML data lake (too large for GitHub)
+data_lake/raw_html/
+data_lake/*.htm
+
+# Jupyter & Python cache files
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
